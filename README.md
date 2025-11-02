@@ -1,28 +1,28 @@
-# React + Vite
+# 🌐 Owen Maha Putra — 3D Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my personal **3D web developer portfolio**, inspired by [Adrian Hajdin’s Mastery JS tutorial](https://www.youtube.com/@javascriptmastery).  
+It showcases my skills in **Front-End Development**, **React Three Fiber (Three.js)**, and **GSAP animations** — all brought together in a modern, interactive design.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tech Stack
 
-## Expanding the ESLint configuration
+- **React.js / Next.js** – framework for building the app  
+- **Three.js + React Three Fiber + Drei** – for 3D models and interactions  
+- **GSAP** – smooth animations and transitions  
+- **Tailwind CSS** – modern responsive styling  
+- **Vite / Next.js Build** – optimized build system  
+- **Deployed on Vercel**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
 
-# React + Vite
+## 💡 Features
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 3D interactive hero section  
+- Animated experience timeline and skill cards  
+- Smooth scrolling and parallax effects  
+- Fully responsive design  
+- Easy navigation between sections
 
 ---
 
