@@ -3,6 +3,8 @@
 This is my personal **3D web developer portfolio**, inspired by [Adrian Hajdin’s Mastery JS tutorial](https://www.youtube.com/@javascriptmastery).  
 It showcases my skills in **Front-End Development**, **React Three Fiber (Three.js)**, and **GSAP animations** — all brought together in a modern, interactive design.
 
+Live Demo : https://owenmp-portofolio.vercel.app/
+
 ---
 
 ## 🚀 Tech Stack
